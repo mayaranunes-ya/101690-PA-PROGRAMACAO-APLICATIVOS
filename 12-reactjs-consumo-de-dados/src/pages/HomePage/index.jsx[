@@ -1,0 +1,10 @@
+import './atyles.css'
+
+export default functin HomePage(){
+    return(
+        <div>
+          <h1>gestão de clientes</h1>
+          <p>bem-vindo</p>
+        </div>
+    )
+}
